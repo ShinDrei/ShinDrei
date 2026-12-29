@@ -29,4 +29,26 @@
 </picture>
 </p>
 
+<h2 align="center">About Me</h2>
+
+<p align="center">
+<b>Studying:</b> BS Computer Engineering, University of Perpetual Help System Cauayan<br>
+<b>Trained:</b> 480 hours in IT support and networking at Creotec Philippines, 2026<br>
+<b>Learning:</b> machine learning, AI and data analysis<br>
+<b>Next goal:</b> my first open-source contributions
+</p>
+
+<h2 align="center">Certificates</h2>
+
+<div align="center">
+
+| Course or seminar | From | Year |
+| :-- | :-- | :-- |
+| Introduction to AI Literacy and Responsible Use | Mapúa University | 2026 |
+| Understanding Blockchain: The Future of Digital Trust | Isabela State University | 2026 |
+| Machine Learning and Deep Learning Algorithms | ICpEP Region 2 | 2025 |
+| Data Analytics 101: Making Sense of Data | ICpEP Region 2 | 2025 |
+
+</div>
+
 <p align="center"><sub>Banner: pixel fan art of Liyue Harbor from Genshin Impact, a game by HoYoverse.</sub></p>
