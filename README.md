@@ -20,4 +20,13 @@
   <img src="assets/github.svg" height="30" alt="GitHub">
 </p>
 
+<h2 align="center">My Skills</h2>
+
+<p align="center">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/skills-phone.svg">
+  <img src="assets/skills.svg" width="100%" alt="My skills: hardware assembly 80%, troubleshooting 80%, networking 70%, circuits 60%. Learning now: machine learning 40%, artificial intelligence 40%.">
+</picture>
+</p>
+
 <p align="center"><sub>Banner: pixel fan art of Liyue Harbor from Genshin Impact, a game by HoYoverse.</sub></p>
